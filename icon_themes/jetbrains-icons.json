@@ -26,6 +26,9 @@
         "7z": "archive",
         "tar": "archive",
         "java": "java",
+        "jmp": "jmp",
+        "jmc": "jmc",
+        "jma": "jma",
         "pl": "perl",
         "pm": "perl",
         "yml": "yaml",
@@ -223,6 +226,15 @@
         },
         "java": {
           "path": "./icons/dark/java.svg"
+        },
+        "jmp": {
+          "path": "./icons/dark/jmp.svg"
+        },
+        "jmc": {
+          "path": "./icons/dark/jmc.svg"
+        },
+        "jma": {
+          "path": "./icons/dark/jma.svg"
         },
         "javascript": {
           "path": "./icons/dark/javascript.svg"
@@ -486,6 +498,9 @@
         "7z": "archive",
         "tar": "archive",
         "java": "java",
+        "jmp": "jmp",
+        "jmc": "jmc",
+        "jma": "jma",
         "pl": "perl",
         "pm": "perl",
         "yml": "yaml",
@@ -683,6 +698,15 @@
         },
         "java": {
           "path": "./icons/light/java.svg"
+        },
+        "jmp": {
+          "path": "./icons/light/jmp.svg"
+        },
+        "jmc": {
+          "path": "./icons/light/jmc.svg"
+        },
+        "jma": {
+          "path": "./icons/light/jma.svg"
         },
         "javascript": {
           "path": "./icons/light/javascript.svg"
